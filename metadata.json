@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 进化吧，小怪兽",
+  "description": "A fun, space-themed Pinyin learning game where kids feed a monster to help it evolve into a dragon.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
